@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-134223-B770-ErdosPrimePowerSumMaximumUpperLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3682714aed6249e85862bf7228ab534558c66bd99eaa15920bd4755ebf70fe0a",
+      "source": {
+        "revision": "10284388437e69c3d6ffd132d36a910f531bec45",
+        "path": "README.md",
+        "sha256": "3a61321fb7cfbe828862188065cc1e410ec8ddac5838c5847490927f990ccd40",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 114 (PDF p. 2), equation (4) and the sentence “(4) was posed by me at the \"Schweitzer competition\" in 1982.”",
+        "prior_credit": "Paul Erdős proposed this problem at the 1982 Schweitzer competition. He proved the upper-limit formula in Theorem 4 of the cited paper, using a construction of arbitrarily large near-maximal cutoffs and the maximal order of the number of distinct prime divisors."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, let $f(n)$ be the sum of the largest power at most $n$ of each distinct prime divisor. Write $\\mathbb{P}$ for the set of primes.\n\n$$\nf(n)=\\sum_{\\substack{p\\in\\mathbb{P}\\\\p\\mid n}}p^{\\lfloor\\log_p n\\rfloor}.\n$$\n\nFor a natural cutoff $x\\ge 3$, set\n\n$$\nm(x)=\\max_{1\\le n<x}f(n),\\qquad\nA(x)=\\frac{x\\log x}{\\log\\log x},\\qquad\nR(x)=\\frac{m(x)}{A(x)}.\n$$\n\nFor every $\\varepsilon>0$, prove both bounds.\n\n- There exists a natural number $N\\ge 3$ such that every natural number $x\\ge N$ satisfies $R(x)<1+\\varepsilon$.\n- For every natural number $N$, there exists a natural number $x\\ge 3$ with $x\\ge N$ and $1-\\varepsilon<R(x)$.\n\nEquivalently, the upper limit is\n\n$$\n\\limsup_{\\substack{x\\to\\infty\\\\x\\in\\mathbb{N}}}R(x)=1.\n$$\n\nThe same upper limit holds over real cutoffs. For real $x\\ge 3$, the strict maximum satisfies $m(x)=m(\\lceil x\\rceil)$, and $A(\\lceil x\\rceil)/A(x)\\to 1$ as $x\\to\\infty$.",
+          "title": "Upper limit of the normalized maximum prime-power sum (1982 Schweitzer competition)",
+          "value": "The target makes both parts of the upper-limit assertion explicit for the strict cutoff in the 1982 competition problem. Eventual upper control and recurrent lower values specify exactly the constant proved by Erdős."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $f(n)$ 为以下各项之和。对它的每个不同素因子，取该素数的不超过 $n$ 的最大幂。记 $\\mathbb{P}$ 为素数集合。\n\n$$\nf(n)=\\sum_{\\substack{p\\in\\mathbb{P}\\\\p\\mid n}}p^{\\lfloor\\log_p n\\rfloor}.\n$$\n\n对自然数截断点 $x\\ge 3$，定义\n\n$$\nm(x)=\\max_{1\\le n<x}f(n),\\qquad\nA(x)=\\frac{x\\log x}{\\log\\log x},\\qquad\nR(x)=\\frac{m(x)}{A(x)}.\n$$\n\n证明对每个 $\\varepsilon>0$，以下两个界都成立。\n\n- 存在自然数 $N\\ge 3$，使得对每个满足 $x\\ge N$ 的自然数，都有 $R(x)<1+\\varepsilon$。\n- 对每个自然数 $N$，存在自然数 $x\\ge 3$，满足 $x\\ge N$ 且 $1-\\varepsilon<R(x)$。\n\n等价地，上极限为\n\n$$\n\\limsup_{\\substack{x\\to\\infty\\\\x\\in\\mathbb{N}}}R(x)=1.\n$$\n\n取实数截断点时，上极限相同。对于实数 $x\\ge 3$，严格截断下的最大值满足 $m(x)=m(\\lceil x\\rceil)$，且 $A(\\lceil x\\rceil)/A(x)\\to 1$（当 $x\\to\\infty$ 时）。",
+          "title": "归一化素数幂和最大值的上极限（1982 年施韦策数学竞赛）",
+          "value": "该目标按 1982 年竞赛题的严格截断约定写出上极限断言的两个条件。最终上界与反复出现的下界共同刻画了埃尔德什证明的常数。"
+        }
+      }
+    }
+  }
 }
